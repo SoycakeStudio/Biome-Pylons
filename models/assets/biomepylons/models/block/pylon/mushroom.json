@@ -1,0 +1,173 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"render_type": "minecraft:cutout",
+	"textures": {
+		"brown_mushroom_block": "block/brown_mushroom_block",
+		"particle": "block/dirt",
+		"dirt": "block/dirt",
+		"mushroom_block_inside": "block/mushroom_block_inside",
+		"mushroom_stem": "block/mushroom_stem",
+		"red_mushroom_block": "block/red_mushroom_block"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 1],
+			"to": [15, 2, 15],
+			"faces": {
+				"north": {"uv": [1, 14, 15, 16], "texture": "#dirt"},
+				"east": {"uv": [1, 14, 15, 16], "texture": "#dirt"},
+				"south": {"uv": [1, 14, 15, 16], "texture": "#dirt"},
+				"west": {"uv": [1, 14, 15, 16], "texture": "#dirt"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#dirt"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#dirt", "cullface": "down"}
+			}
+		},
+		{
+			"from": [13, 0, 9],
+			"to": [23, 1, 19],
+			"faces": {
+				"north": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"east": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"south": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"west": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"up": {"uv": [6, 6, 16, 16], "texture": "#dirt"},
+				"down": {"uv": [6, 6, 16, 16], "texture": "#dirt", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-8, 0, -6],
+			"to": [2, 1, 4],
+			"faces": {
+				"north": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"east": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"south": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"west": {"uv": [6, 15, 16, 16], "texture": "#dirt"},
+				"up": {"uv": [6, 6, 16, 16], "texture": "#dirt"},
+				"down": {"uv": [6, 6, 16, 16], "texture": "#dirt", "cullface": "down"}
+			}
+		},
+		{
+			"from": [5, 2, 5],
+			"to": [11, 5, 11],
+			"faces": {
+				"north": {"uv": [5, 11, 11, 14], "texture": "#mushroom_stem"},
+				"east": {"uv": [5, 11, 11, 14], "texture": "#mushroom_stem"},
+				"south": {"uv": [5, 11, 11, 14], "texture": "#mushroom_stem"},
+				"west": {"uv": [5, 11, 11, 14], "texture": "#mushroom_stem"},
+				"up": {"uv": [5, 5, 11, 11], "texture": "#mushroom_stem"},
+				"down": {"uv": [5, 5, 11, 11], "texture": "#mushroom_stem"}
+			}
+		},
+		{
+			"from": [18, 1, 13],
+			"to": [21, 15, 16],
+			"faces": {
+				"north": {"uv": [11, 1, 14, 15], "texture": "#mushroom_stem"},
+				"east": {"uv": [0, 1, 3, 15], "texture": "#mushroom_stem"},
+				"south": {"uv": [2, 1, 5, 15], "texture": "#mushroom_stem"},
+				"west": {"uv": [13, 1, 16, 15], "texture": "#mushroom_stem"},
+				"up": {"uv": [2, 13, 5, 16], "texture": "#mushroom_stem"},
+				"down": {"uv": [2, 0, 5, 3], "texture": "#mushroom_stem"}
+			}
+		},
+		{
+			"from": [-5, 1, -3],
+			"to": [-3, 5, -1],
+			"faces": {
+				"north": {"uv": [3, 11, 5, 15], "texture": "#mushroom_stem"},
+				"east": {"uv": [1, 11, 3, 15], "texture": "#mushroom_stem"},
+				"south": {"uv": [11, 11, 13, 15], "texture": "#mushroom_stem"},
+				"west": {"uv": [13, 11, 15, 15], "texture": "#mushroom_stem"},
+				"up": {"uv": [11, 13, 13, 15], "texture": "#mushroom_stem"},
+				"down": {"uv": [11, 1, 13, 3], "texture": "#mushroom_stem"}
+			}
+		},
+		{
+			"from": [3, 0, 17],
+			"to": [5, 3, 19],
+			"faces": {
+				"north": {"uv": [11, 13, 13, 16], "texture": "#mushroom_stem"},
+				"east": {"uv": [13, 13, 15, 16], "texture": "#mushroom_stem"},
+				"south": {"uv": [3, 13, 5, 16], "texture": "#mushroom_stem"},
+				"west": {"uv": [1, 13, 3, 16], "texture": "#mushroom_stem"},
+				"up": {"uv": [3, 1, 5, 3], "texture": "#mushroom_stem"},
+				"down": {"uv": [3, 13, 5, 15], "texture": "#mushroom_stem", "cullface": "down"}
+			}
+		},
+		{
+			"from": [2, 5, 2],
+			"to": [14, 6, 14],
+			"faces": {
+				"north": {"uv": [2, 10, 14, 11], "texture": "#mushroom_block_inside"},
+				"east": {"uv": [2, 10, 14, 11], "texture": "#mushroom_block_inside"},
+				"south": {"uv": [2, 10, 14, 11], "texture": "#mushroom_block_inside"},
+				"west": {"uv": [2, 10, 14, 11], "texture": "#mushroom_block_inside"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#mushroom_block_inside"},
+				"down": {"uv": [2, 2, 14, 14], "texture": "#mushroom_block_inside"}
+			}
+		},
+		{
+			"from": [0, 6, 0],
+			"to": [16, 9, 16],
+			"faces": {
+				"north": {"uv": [0, 3, 16, 6], "texture": "#red_mushroom_block"},
+				"east": {"uv": [0, 11, 16, 14], "texture": "#red_mushroom_block"},
+				"south": {"uv": [0, 6, 16, 9], "texture": "#red_mushroom_block"},
+				"west": {"uv": [0, 2, 16, 5], "texture": "#red_mushroom_block"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#red_mushroom_block"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#red_mushroom_block"}
+			}
+		},
+		{
+			"from": [1, 9, 1],
+			"to": [15, 10, 15],
+			"faces": {
+				"north": {"uv": [0, 1, 12, 2], "texture": "#red_mushroom_block"},
+				"east": {"uv": [0, 1, 12, 2], "texture": "#red_mushroom_block"},
+				"south": {"uv": [0, 1, 12, 2], "texture": "#red_mushroom_block"},
+				"west": {"uv": [0, 1, 12, 2], "texture": "#red_mushroom_block"},
+				"up": {"uv": [3, 3, 15, 15], "texture": "#red_mushroom_block"},
+				"down": {"uv": [2, 2, 14, 14], "texture": "#red_mushroom_block"}
+			}
+		},
+		{
+			"from": [-7, 5, -5],
+			"to": [-1, 8, 1],
+			"faces": {
+				"north": {"uv": [7, 1, 13, 4], "texture": "#red_mushroom_block"},
+				"east": {"uv": [0, 2, 6, 5], "texture": "#red_mushroom_block"},
+				"south": {"uv": [1, 6, 7, 9], "texture": "#red_mushroom_block"},
+				"west": {"uv": [1, 2, 7, 5], "texture": "#red_mushroom_block"},
+				"up": {"uv": [0, 0, 6, 6], "texture": "#red_mushroom_block"},
+				"down": {"uv": [1, 1, 7, 7], "texture": "#red_mushroom_block"}
+			}
+		},
+		{
+			"from": [2, 3, 16],
+			"to": [6, 5, 20],
+			"faces": {
+				"north": {"uv": [1, 1, 5, 3], "texture": "#red_mushroom_block"},
+				"east": {"uv": [1, 1, 5, 3], "texture": "#red_mushroom_block"},
+				"south": {"uv": [1, 1, 5, 3], "texture": "#red_mushroom_block"},
+				"west": {"uv": [1, 1, 5, 3], "texture": "#red_mushroom_block"},
+				"up": {"uv": [1, 1, 5, 5], "texture": "#red_mushroom_block"},
+				"down": {"uv": [1, 1, 5, 5], "texture": "#red_mushroom_block"}
+			}
+		},
+		{
+			"from": [16, 15, 11],
+			"to": [23, 17, 18],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 0, 0]},
+			"faces": {
+				"north": {"uv": [7, 14, 15, 16], "texture": "#brown_mushroom_block"},
+				"east": {"uv": [7, 14, 16, 16], "texture": "#brown_mushroom_block"},
+				"south": {"uv": [1, 14, 9, 16], "texture": "#brown_mushroom_block"},
+				"west": {"uv": [7, 14, 16, 16], "texture": "#brown_mushroom_block"},
+				"up": {"uv": [1, 7, 9, 16], "texture": "#brown_mushroom_block"},
+				"down": {"uv": [1, 7, 9, 16], "texture": "#brown_mushroom_block"}
+			}
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "L R",
+    "BBB"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "L": {
+      "item": "minecraft:spruce_log"
+    },
+    "R": {
+      "item": "minecraft:spruce_log"
+    },
+    "B": {
+      "item": "minecraft:snow_block"
+    }
+  },
+  "result": {
+    "id": "biomepylons:pylon",
+    "components": {
+      "biomepylons:type": "biomepylons:snow"
+    }
+  }
+}

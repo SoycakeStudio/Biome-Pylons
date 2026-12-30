@@ -1,0 +1,15 @@
+{
+  "_comment": "Works where any of the biomes is. If dimensions are given, the biomes are ignored. Without either it works anywhere. max_y is the highest it works.",
+  "model": "biomepylons:block/pylon/forest",
+  "biomes": [
+    "#minecraft:is_forest",
+    "#c:is_forest",
+    "#minecraft:is_taiga",
+    "#c:is_taiga",
+    "#minecraft:is_hill",
+    "minecraft:cherry_grove",
+    "biomesoplenty:origin_valley",
+    "biomesoplenty:forested_field",
+    "biomesoplenty:old_growth_woodland"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "L R",
+    "BBB"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "L": {
+      "item": "minecraft:nether_star"
+    },
+    "R": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "minecraft:quartz_block"
+    }
+  },
+  "result": {
+    "id": "biomepylons:pylon",
+    "components": {
+      "biomepylons:type": "biomepylons:universal"
+    }
+  }
+}

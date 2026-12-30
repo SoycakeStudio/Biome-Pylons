@@ -1,0 +1,69 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.150'
+    id 'com.diffplug.spotless' version '8.1.0' apply false
+    id 'net.ltgt.errorprone' version '5.2.0' apply false
+}
+
+version = mod_version
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = neo_version
+    parchment {
+        minecraftVersion = minecraft_version
+        mappingsVersion = parchment_mappings_version
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.test) // the game tests; never in the jar
+        }
+    }
+    addModdingDependenciesTo sourceSets.test
+    runs {
+        gameTestServer { // gradlew runGameTestServer: the mod on its own
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+    }
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.terraformersmc.com/releases/' } }
+        filter { includeGroup 'dev.emi' }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.blamejared.com' } }
+        filter { includeGroup 'mezz.jei' }
+    }
+}
+
+dependencies {
+    // Optional at runtime: only compat/ touches them, and each loads its own class.
+    compileOnly("dev.emi:emi-neoforge:${emi_version}") { transitive = false }
+    compileOnly("mezz.jei:jei-1.21.1-common-api:${jei_version}") { transitive = false }
+    compileOnly("mezz.jei:jei-1.21.1-neoforge-api:${jei_version}") { transitive = false }
+}
+
+processResources {
+    // The stands, types and recipes. Textures there are copies of other people's, for Blockbench only.
+    from('models') { exclude '**/textures/**' }
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    var props = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version,
+                 mod_license: mod_license, neo_version: neo_version, minecraft_version: minecraft_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// The author's formatter and lint, used only where they exist next to this repo.
+def checks = file('../tools/java-checks.gradle')
+if (checks.exists()) {
+    apply plugin: 'com.diffplug.spotless'
+    apply plugin: 'net.ltgt.errorprone'
+    apply from: checks
+}

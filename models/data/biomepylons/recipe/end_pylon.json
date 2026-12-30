@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "L R",
+    "BBB"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "L": {
+      "item": "minecraft:purpur_pillar"
+    },
+    "R": {
+      "item": "minecraft:chorus_flower"
+    },
+    "B": {
+      "item": "minecraft:end_stone"
+    }
+  },
+  "result": {
+    "id": "biomepylons:pylon",
+    "components": {
+      "biomepylons:type": "biomepylons:end"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "L R",
+    "BBB"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:emerald_block"
+    },
+    "L": {
+      "tag": "minecraft:jungle_logs"
+    },
+    "R": {
+      "item": "minecraft:bamboo_block"
+    },
+    "B": {
+      "item": "minecraft:cobblestone"
+    }
+  },
+  "result": {
+    "id": "biomepylons:pylon",
+    "components": {
+      "biomepylons:type": "biomepylons:jungle"
+    }
+  }
+}

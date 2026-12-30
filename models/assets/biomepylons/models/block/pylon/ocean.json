@@ -1,0 +1,131 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"render_type": "minecraft:cutout",
+	"textures": {
+		"kelp": "block/kelp",
+		"kelp_plant": "block/kelp_plant",
+		"particle": "block/sand",
+		"sand": "block/sand"
+	},
+	"elements": [
+		{
+			"from": [-2, 0, -4],
+			"to": [8, 2, 7],
+			"faces": {
+				"north": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"east": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"south": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"west": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"up": {"uv": [6, 5, 16, 16], "texture": "#sand"},
+				"down": {"uv": [6, 5, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [3, 2, 2],
+			"to": [13, 4, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 2, 6]},
+			"faces": {
+				"north": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"east": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"south": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"west": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"up": {"uv": [6, 5, 16, 16], "texture": "#sand"},
+				"down": {"uv": [6, 5, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-2, 0, 7],
+			"to": [8, 2, 19],
+			"faces": {
+				"north": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"east": {"uv": [4, 14, 16, 16], "texture": "#sand"},
+				"south": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"west": {"uv": [4, 14, 16, 16], "texture": "#sand"},
+				"up": {"uv": [6, 4, 16, 16], "texture": "#sand"},
+				"down": {"uv": [6, 4, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, 0, -4],
+			"to": [18, 2, 7],
+			"faces": {
+				"north": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"east": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"south": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"west": {"uv": [5, 14, 16, 16], "texture": "#sand"},
+				"up": {"uv": [6, 5, 16, 16], "texture": "#sand"},
+				"down": {"uv": [6, 5, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, 0, 7],
+			"to": [18, 2, 19],
+			"faces": {
+				"north": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"east": {"uv": [4, 14, 16, 16], "texture": "#sand"},
+				"south": {"uv": [6, 14, 16, 16], "texture": "#sand"},
+				"west": {"uv": [4, 14, 16, 16], "texture": "#sand"},
+				"up": {"uv": [6, 4, 16, 16], "texture": "#sand"},
+				"down": {"uv": [6, 4, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [15, 0, 11],
+			"to": [27, 1, 25],
+			"faces": {
+				"north": {"uv": [4, 15, 16, 16], "texture": "#sand"},
+				"east": {"uv": [2, 15, 16, 16], "texture": "#sand"},
+				"south": {"uv": [4, 15, 16, 16], "texture": "#sand"},
+				"west": {"uv": [2, 15, 16, 16], "texture": "#sand"},
+				"up": {"uv": [4, 2, 16, 16], "texture": "#sand"},
+				"down": {"uv": [4, 2, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-8, 0, 0],
+			"to": [0, 1, 11],
+			"faces": {
+				"north": {"uv": [0, 15, 8, 16], "texture": "#sand"},
+				"east": {"uv": [5, 15, 16, 16], "texture": "#sand"},
+				"south": {"uv": [8, 15, 16, 16], "texture": "#sand"},
+				"west": {"uv": [0, 15, 11, 16], "texture": "#sand"},
+				"up": {"uv": [8, 0, 16, 11], "texture": "#sand"},
+				"down": {"uv": [8, 5, 16, 16], "texture": "#sand", "cullface": "down"}
+			}
+		},
+		{
+			"from": [16, 1, 20],
+			"to": [30, 17, 20],
+			"faces": {
+				"north": {"uv": [2, 0, 16, 16], "texture": "#kelp_plant"},
+				"south": {"uv": [0, 0, 14, 16], "texture": "#kelp_plant"}
+			}
+		},
+		{
+			"from": [23, 1, 13],
+			"to": [23, 17, 27],
+			"faces": {
+				"east": {"uv": [2, 0, 16, 16], "texture": "#kelp_plant"},
+				"west": {"uv": [2, 0, 16, 16], "texture": "#kelp_plant"}
+			}
+		},
+		{
+			"from": [16, 17, 20],
+			"to": [30, 28, 20],
+			"faces": {
+				"north": {"uv": [2, 4, 16, 15], "texture": "#kelp"},
+				"south": {"uv": [0, 4, 14, 15], "texture": "#kelp"}
+			}
+		},
+		{
+			"from": [23, 17, 13],
+			"to": [23, 28, 27],
+			"faces": {
+				"east": {"uv": [2, 4, 16, 15], "texture": "#kelp"},
+				"west": {"uv": [2, 4, 16, 15], "texture": "#kelp"}
+			}
+		}
+	]
+}

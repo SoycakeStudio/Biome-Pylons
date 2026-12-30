@@ -1,0 +1,9 @@
+{
+  "_comment": "Works where any of the biomes is. If dimensions are given, the biomes are ignored. Without either it works anywhere. max_y is the highest it works.",
+  "model": "biomepylons:block/pylon/snow",
+  "biomes": [
+    "#c:is_snowy",
+    "#c:is_icy",
+    "biomesoplenty:wintry_origin_valley"
+  ]
+}

@@ -1,0 +1,8 @@
+build/
+.gradle/
+run/
+.idea/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+# Copies of vanilla textures, for Blockbench only
+models/**/textures/

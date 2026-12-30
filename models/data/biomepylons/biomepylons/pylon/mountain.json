@@ -1,0 +1,13 @@
+{
+  "_comment": "Works where any of the biomes is. If dimensions are given, the biomes are ignored. Without either it works anywhere. max_y is the highest it works.",
+  "model": "biomepylons:block/pylon/mountain",
+  "biomes": [
+    "#minecraft:is_mountain",
+    "#c:is_mountain",
+    "#minecraft:is_hill",
+    "biomesoplenty:volcanic_plains"
+  ],
+  "not_biomes": [
+    "minecraft:cherry_grove"
+  ]
+}

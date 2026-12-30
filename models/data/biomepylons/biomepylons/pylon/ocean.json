@@ -1,0 +1,11 @@
+{
+  "_comment": "Works where any of the biomes is. If dimensions are given, the biomes are ignored. Without either it works anywhere. max_y is the highest it works.",
+  "model": "biomepylons:block/pylon/ocean",
+  "biomes": [
+    "#minecraft:is_ocean",
+    "#c:is_ocean",
+    "#minecraft:is_beach",
+    "#c:is_beach",
+    "minecraft:stony_shore"
+  ]
+}

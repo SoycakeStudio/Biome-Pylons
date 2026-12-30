@@ -1,0 +1,9 @@
+{
+  "_comment": "Works where any of the biomes is. If dimensions are given, the biomes are ignored. Without either it works anywhere. max_y is the highest it works.",
+  "model": "biomepylons:block/pylon/plains",
+  "biomes": [
+    "#c:is_plains",
+    "#minecraft:is_savanna",
+    "#c:is_savanna"
+  ]
+}
