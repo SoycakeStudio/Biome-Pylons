@@ -6,3 +6,8 @@ run/
 !gradle/wrapper/gradle-wrapper.jar
 # Copies of vanilla textures, for Blockbench only
 models/**/textures/
+bin/
+
+# Temporary: not sure if we need a launch.json or eclipse test
+.vscode/
+.eclipse/
